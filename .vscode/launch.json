@@ -1,0 +1,99 @@
+{
+    // Use o IntelliSense para saber mais sobre os atributos possíveis.
+    // Focalizar para exibir as descrições dos atributos existentes.
+    // Para obter mais informações, acesse: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "exercicio3",
+            "request": "launch",
+            "mainClass": "Estrutura_Controle.exercicio3",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "exercicio2",
+            "request": "launch",
+            "mainClass": "Estrutura_Controle.exercicio2",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "exercicio1",
+            "request": "launch",
+            "mainClass": "Estrutura_Controle.exercicio1",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "exercicio4",
+            "request": "launch",
+            "mainClass": "Estrutura_Controle.exercicio4",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "exercicio4",
+            "request": "launch",
+            "mainClass": "fundamentos.exercicio4",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "exercicio3",
+            "request": "launch",
+            "mainClass": "fundamentos.exercicio3",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "exercicio2",
+            "request": "launch",
+            "mainClass": "fundamentos.exercicio2",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "exercicio1",
+            "request": "launch",
+            "mainClass": "fundamentos.exercicio1",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "exercicio1",
+            "request": "launch",
+            "mainClass": "exercicio1",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "Operadores",
+            "request": "launch",
+            "mainClass": "Operadores",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "trinha_java_5e099f2e"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "args": "21 java"
+        },
+        {
+            "type": "java",
+            "name": "HelloWorld",
+            "request": "launch",
+            "mainClass": "HelloWorld",
+            "projectName": "trinha_java_5e099f2e"
+        }
+    ]
+}
